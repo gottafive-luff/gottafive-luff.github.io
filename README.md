@@ -6,7 +6,7 @@ title: Privacy Policy
 
 **Effective Date:** December 19, 2026
 
-This privacy policy applies to the **Luff Gomoku / Renju** mobile application (developed by Gottafive).
+This privacy policy applies to the **Luff Gomoku / Renju** mobile application (developed by Thomas Gronwall).
 
 ## Information Collection and Use
 
